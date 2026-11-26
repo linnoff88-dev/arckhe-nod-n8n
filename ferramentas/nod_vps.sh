@@ -7,19 +7,19 @@ help() {
 Uso: nod_vps.sh COMANDO usuario@host [opções]
 Comandos: instalar, status, tunel, token, logs, parar, atualizar, backup
 Opções comuns:
-  --chave ARQUIVO   Chave SSH (senão, usa agente/configuração SSH)
-  --porta NUMERO    Porta remota (padrão: 4310)
-  --pasta CAMINHO   Checkout remoto absoluto (padrão: /opt/nod)
-  --local NUMERO    Porta local, apenas tunel (padrão: mesma porta remota)
+  --chave ARQUIVO   Chave SSH (senêo, usa agente/configuraçêo SSH)
+  --porta NUMERO    Porta remota (padrêo: 4310)
+  --pasta CAMINHO   Checkout remoto absoluto (padrêo: /opt/nod)
+  --local NUMERO    Porta local, apenas tunel (padrêo: mesma porta remota)
   --ref REVISAO     Commit/tag, apenas atualizar (obrigatório)
   --help           Esta ajuda
 NOD_VPS_DRY=1: mostra o plano e comando SSH, sem conectar nem ler token.
 Requer Bash e SSH local; Linux, Docker >=25, Compose >=2, Buildx,
 Git, Python 3, OpenSSL, hash, curl, ss, flock, nice e timeout no servidor.
-Não instala dependências. Usuário remoto precisa usar Docker e escrever na pasta.
+Nêo instala dependências. Usuário remoto precisa usar Docker e escrever na pasta.
 Build: timeout de 90 minutos, nice 10; sem retry automático.
 Backup fica ao lado do checkout, em pasta privada com data e PID.
-Token: somente terminal interativo; não redirecione nem grave a sessão.
+Token: somente terminal interativo; nêo redirecione nem grave a sessêo.
 Túnel fica em primeiro plano; Ctrl+C fecha somente o túnel.
 HELP
 }
@@ -74,12 +74,12 @@ c=json.load(sys.stdin)
 s=c["services"]["server"]
 port=str(s["environment"]["PORT"])
 if s["environment"]["NOD_PUBLIC_URL"] != "http://localhost:"+port:
- sys.exit("ERRO: origin inesperada; este script exige instalação privada em http://localhost:PORT.")
+ sys.exit("ERRO: origin inesperada; este script exige instalaçêo privada em http://localhost:PORT.")
 for name,s in c["services"].items():
  for p in s.get("ports",[]):
-  if p.get("host_ip")!="127.0.0.1": sys.exit("ERRO: porta fora do loopback; operação recusada.")
+  if p.get("host_ip")!="127.0.0.1": sys.exit("ERRO: porta fora do loopback; operaçêo recusada.")
  if s.get("restart")!="unless-stopped": sys.exit("ERRO: restart policy inesperada.")
-print("Configuração OK: portas privadas e restart unless-stopped.")'
+print("Configuraçêo OK: portas privadas e restart unless-stopped.")'
  }
  health() {
   docker compose ps -a
@@ -102,34 +102,34 @@ print("Configuração OK: portas privadas e restart unless-stopped.")'
   local dest="${folder}-backup-$(date -u +%Y%m%dT%H%M%SZ)-$$"
   printf 'Backup privado na VPS: %s. Pausa temporária apenas do Nod.\n' "$dest"
   timeout --kill-after=30s 90m sh backup.sh "$dest" 2>&1 | redact
-  [[ -f $dest/complete ]] || fail 'Backup não foi concluído.'
+  [[ -f $dest/complete ]] || fail 'Backup nêo foi concluído.'
  }
  build() {
   local start=$SECONDS result=0
   validate_config
   nice -n 10 timeout --kill-after=30s 90m docker compose up -d --build --wait 2>&1 | redact || result=$?
-  printf 'Build e inicialização: %s segundos; código %s.\n' "$((SECONDS-start))" "$result"
-  (( result == 0 )) || fail 'Build falhou. Não há retry automático. Após duas falhas, pare; não apague recursos.'
+  printf 'Build e inicializaçêo: %s segundos; código %s.\n' "$((SECONDS-start))" "$result"
+  (( result == 0 )) || fail 'Build falhou. Nêo há retry automático. Após duas falhas, pare; nêo apague recursos.'
   health
  }
  if [[ $action == instalar || $action == atualizar ]]; then check_requirements; fi
  if [[ $action == instalar ]]; then
   if [[ -e $folder ]]; then
-   [[ -d $folder/.git ]] || fail 'Pasta existente não é checkout Git.'
+   [[ -d $folder/.git ]] || fail 'Pasta existente nêo é checkout Git.'
   else
    [[ -z $(ss -H -ltn "sport = :$port") ]] || fail 'Porta ocupada.'
    git clone https://github.com/n8n-io/nod.git "$folder"
   fi
  fi
- cd "$folder/deployment/self-host" || fail 'Instalação não encontrada.'
+ cd "$folder/deployment/self-host" || fail 'Instalaçêo nêo encontrada.'
  case "$action" in instalar|atualizar|backup|parar)
   exec 9>.nod-vps.lock
-  flock -n 9 || fail 'Outra operação Nod está em andamento.';; esac
+  flock -n 9 || fail 'Outra operaçêo Nod está em andamento.';; esac
  case "$action" in
  instalar)
-  # Não atualiza uma instalação ativa sem backup.
+  # Nêo atualiza uma instalaçêo ativa sem backup.
   if [[ -f .env ]]; then
-   printf 'Configuração existente: preservada. Para mudar revisão, use atualizar --ref.\n'
+   printf 'Configuraçêo existente: preservada. Para mudar revisêo, use atualizar --ref.\n'
   else
    [[ -z $(git status --porcelain --untracked-files=no) ]] || fail 'Checkout alterado.'
    git pull --ff-only
@@ -154,7 +154,7 @@ print("Configuração OK: portas privadas e restart unless-stopped.")'
   python3 -c 'from pathlib import Path
 for line in Path(".env").read_text().splitlines():
  if line.startswith("NOD_AUTH_TOKEN="): print(line.split("=",1)[1]); break
-else: raise SystemExit("Token não encontrado.")';;
+else: raise SystemExit("Token nêo encontrado.")';;
  esac
 }
 # Entrada interna; SSH recebe ambiente limpo, sem overrides de Compose/segredos.
@@ -178,7 +178,7 @@ while (( $# )); do
   [[ $# -ge 2 && -n $2 && $2 != --* ]] || fail "Falta valor para $1."
   case "$1" in --chave) key=$2;; --porta) port=$2;; --pasta) folder=$2;; --local) local_port=$2;; --ref) revision=$2;; esac
   shift 2;;
- *) fail "Opção desconhecida: $1";;
+ *) fail "Opçêo desconhecida: $1";;
  esac
 done
 valid_port() { [[ $1 =~ ^[0-9]{1,5}$ ]] && (( 10#$1 >= 1 && 10#$1 <= 65535 )); }
@@ -193,19 +193,19 @@ if [[ $action == atualizar ]]; then
 else [[ -z $revision ]] || fail '--ref só vale para atualizar.'; fi
 ssh_args=(-o BatchMode=yes -o ConnectTimeout=15 -o ServerAliveInterval=30 -o ServerAliveCountMax=3)
 if [[ -n $key ]]; then
- [[ ${NOD_VPS_DRY:-0} == 1 || -r $key ]] || fail 'Chave SSH não pode ser lida.'
+ [[ ${NOD_VPS_DRY:-0} == 1 || -r $key ]] || fail 'Chave SSH nêo pode ser lida.'
  ssh_args+=(-i "$key")
 fi
 if [[ $action == tunel ]]; then
  printf 'Abra http://localhost:%s e mantenha este terminal aberto. Ctrl+C fecha o túnel.\n' "$local_port"
- [[ $local_port == "$port" ]] || printf 'ATENÇÃO: porta alternativa exige NOD_PUBLIC_URL compatível; o Host diferente é recusado. Para uso normal, mantenha as portas iguais.\n'
+ [[ $local_port == "$port" ]] || printf 'ATENÇêO: porta alternativa exige NOD_PUBLIC_URL compatível; o Host diferente é recusado. Para uso normal, mantenha as portas iguais.\n'
  command_args=(ssh "${ssh_args[@]}" -o ExitOnForwardFailure=yes -N -L "127.0.0.1:$local_port:127.0.0.1:$port" "$host")
 else
  printf -v remote_args '%q ' __remote "$action" "$folder" "$port" "$revision"
  command_args=(ssh "${ssh_args[@]}" "$host" "env -i NOD_VPS_REMOTE=1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin bash -s -- $remote_args")
 fi
 if [[ ${NOD_VPS_DRY:-0} == 1 ]]; then
- printf 'DRY: ação=%s pasta=%s porta=%s ref=%s\n' "$action" "$folder" "$port" "$revision"
+ printf 'DRY: açêo=%s pasta=%s porta=%s ref=%s\n' "$action" "$folder" "$port" "$revision"
  case "$action" in
  instalar) echo 'Plano: requisitos; git clone/pull --ff-only; sh setup.sh; NOD_BIND_ADDRESS=127.0.0.1; nice timeout 90m docker compose up -d --build --wait; saúde';;
  atualizar) echo 'Plano: requisitos; fetch/ref; sh backup.sh; complete; docker compose stop; checkout; setup; bind privado; build --wait';;
@@ -216,7 +216,7 @@ if [[ ${NOD_VPS_DRY:-0} == 1 ]]; then
 fi
 if [[ $action == token ]]; then
  [[ -t 1 ]] || fail 'Token só pode ser mostrado em terminal interativo.'
- printf 'ATENÇÃO: o token dá acesso completo. Não grave nem compartilhe esta tela.\n' >&2
+ printf 'ATENÇêO: o token dá acesso completo. Nêo grave nem compartilhe esta tela.\n' >&2
 fi
 if [[ $action == tunel ]]; then exec "${command_args[@]}"; fi
 "${command_args[@]}" < "$0"

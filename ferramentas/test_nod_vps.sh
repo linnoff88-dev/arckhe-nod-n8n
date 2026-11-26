@@ -35,7 +35,7 @@ bad status pessoa@host --ref main
 # Fora do dry, token redirecionado deve falhar ANTES do SSH.
 if NOD_VPS_DRY=0 bash ./nod_vps.sh token pessoa@host > "$work/out" 2>&1; then exit 1; fi
 contains 'Token só pode ser mostrado'; count=$((count+1))
-# Regressão real: executa o editor de .env num diretório isolado.
+# Regressêo real: executa o editor de .env num diretório isolado.
 python3 - "$work" <<'PYTEST'
 from pathlib import Path
 import re,subprocess,sys

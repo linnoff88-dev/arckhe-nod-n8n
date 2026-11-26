@@ -24,7 +24,7 @@ run_case() {
     printf 'OK teste %s: %s\n' "$name" "$last"
 }
 run_case 'limiares exatos' 0
-run_case 'ARM e versão com epoch' 0 CHECAR_FAKE_ARCH=aarch64 CHECAR_FAKE_DOCKER_VERSION=5:28.0.1-1 CHECAR_FAKE_COMPOSE_VERSION=v2.30.0
+run_case 'ARM e versêo com epoch' 0 CHECAR_FAKE_ARCH=aarch64 CHECAR_FAKE_DOCKER_VERSION=5:28.0.1-1 CHECAR_FAKE_COMPOSE_VERSION=v2.30.0
 run_case 'arquitetura incompatível' 1 CHECAR_FAKE_ARCH=armv7l
 run_case 'CPU abaixo' 1 CHECAR_FAKE_CORES=1
 run_case 'memória abaixo por um byte' 1 CHECAR_FAKE_MEM_BYTES=7999999999

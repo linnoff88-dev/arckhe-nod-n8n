@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Só leitura. Base: FATOS.md F07–F08 e deploy/self-host.mdx do clone oficial.
-# Não executa Docker ou Compose. Consulte as limitações no README.md.
+# Nêo executa Docker ou Compose. Consulte as limitações no README.md.
 set -u
 export LC_ALL=C
 missing=0
@@ -14,7 +14,7 @@ check() {
         missing=$((missing + 1))
     fi
 }
-# Valida antes da comparação; não interpreta entradas como expressões Bash.
+# Valida antes da comparaçêo; nêo interpreta entradas como expressões Bash.
 at_least() {
     [[ $1 =~ ^[0-9]+$ ]] || return 1
     awk -v actual="$1" -v minimum="$2" 'BEGIN {exit !(actual >= minimum)}'
@@ -29,7 +29,7 @@ version_major() {
 docker_ok() { at_least "$(version_major "$1")" 25; }
 compose_ok() { local m; m=$(version_major "$1"); [[ $m =~ ^[0-9]+$ ]] && (( m >= 2 )); }
 present() { [[ $1 == 1 ]]; }
-# Só consulta bancos de pacotes locais; não atualiza índices nem executa serviços.
+# Só consulta bancos de pacotes locais; nêo atualiza índices nem executa serviços.
 package_version() {
     local package result
     for package in "$@"; do
