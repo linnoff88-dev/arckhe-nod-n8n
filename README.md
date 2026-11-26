@@ -8,7 +8,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![nod-n8n](guia/assets/banner.jpg)](https://inematds.github.io/nod-n8n/guia/)
+[![nod-n8n](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 ## O que êÂ©
 
@@ -16,9 +16,9 @@ O Nod êÂ© um agente pessoal grêÂ¡tis e de cêÂ³digo aberto da equi
 
 ## ê°Å¸ââ Guia de uso
 
-https://inematds.github.io/nod-n8n/guia/
+https://linnoff88-dev.github.io/arckhe-/guia/
 
-Material educativo do INEMA, pêÂºblico e gratuito. A documentaêÂ§êÂ£o diz que Nod êÂ© um agente pessoal open source da equipe da n8n, com workspace e browser prêÂ³prios. EstêÂ¡ em prêÂ©via de pesquisa. A base deste kit êÂ© a documentaêÂ§êÂ£o oficial clonada. A instalaêÂ§êÂ£o privada numa VPS foi verificada separadamente; veja [VPS.md](VPS.md). Veja [FATOS.md](FATOS.md), F01ê¢â¬âF02.
+Material educativo do ARCKHÉ, pêÂºblico e gratuito. A documentaêÂ§êÂ£o diz que Nod êÂ© um agente pessoal open source da equipe da n8n, com workspace e browser prêÂ³prios. EstêÂ¡ em prêÂ©via de pesquisa. A base deste kit êÂ© a documentaêÂ§êÂ£o oficial clonada. A instalaêÂ§êÂ£o privada numa VPS foi verificada separadamente; veja [VPS.md](VPS.md). Veja [FATOS.md](FATOS.md), F01ê¢â¬âF02.
 
 - [FATOS.md](FATOS.md): afirmaêÂ§êÂµes, nêÂºmeros e caminhos de origem.
 - [DICAS.md](DICAS.md): 25 dicas com fontes e pegadinhas.

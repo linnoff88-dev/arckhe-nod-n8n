@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![nod-n8n](guia/assets/banner-es.jpg)](https://inematds.github.io/nod-n8n/guia/es/)
+[![nod-n8n](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 ## Qué es
 
@@ -10,9 +10,9 @@ Nod es un agente personal gratuito y de código abierto del equipo de n8n, que f
 
 ## 📖 Guía de uso
 
-https://inematds.github.io/nod-n8n/guia/es/
+https://linnoff88-dev.github.io/arckhe-/guia/es/
 
-Material educativo del INEMA, público y gratuito. La documentación indica que Nod es un agente personal de código abierto del equipo de n8n, con workspace y browser propios. Está en una vista previa de investigación. Este kit usa únicamente la documentación clonada; no es un relato de instalación o uso. Consulta [FATOS.md](FATOS.md), F01–F02.
+Material educativo del ARCKHÉ, público y gratuito. La documentación indica que Nod es un agente personal de código abierto del equipo de n8n, con workspace y browser propios. Está en una vista previa de investigación. Este kit usa únicamente la documentación clonada; no es un relato de instalación o uso. Consulta [FATOS.md](FATOS.md), F01–F02.
 
 - [FATOS.md](FATOS.md): afirmaciones, números y rutas de origen.
 - [DICAS.md](DICAS.md): 25 consejos con fuentes y advertencias.
