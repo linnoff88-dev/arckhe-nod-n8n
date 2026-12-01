@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![nod-n8n](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![nod-n8n](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-nod-n8n/guia/es/)
 
 ## Qué es
 
@@ -10,7 +10,7 @@ Nod es un agente personal gratuito y de código abierto del equipo de n8n, que f
 
 ## 📖 Guía de uso
 
-https://linnoff88-dev.github.io/arckhe-/guia/es/
+https://linnoff88-dev.github.io/arckhe-nod-n8n/guia/es/
 
 Material educativo del ARCKHÉ, público y gratuito. La documentación indica que Nod es un agente personal de código abierto del equipo de n8n, con workspace y browser propios. Está en una vista previa de investigación. Este kit usa únicamente la documentación clonada; no es un relato de instalación o uso. Consulta [FATOS.md](FATOS.md), F01–F02.
 

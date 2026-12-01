@@ -3,6 +3,7 @@
 <!-- Guia PT do kit nod-n8n. Base documental: FATOS.md. -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>nod-n8n — Seu assistente e a regra do sim</title>
@@ -12,13 +13,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero p.lead{color:var(--txt)}
@@ -52,7 +53,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -86,7 +87,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -102,7 +103,7 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/guia/es/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-nod-n8n/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-nod-n8n/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-nod-n8n/guia/es/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
 <nav><div class="wrap">
@@ -122,7 +123,7 @@
 <a class="sec" href="#tecnico">Kit (técnico)</a>
 <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span> <!-- en/: <a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a> -->
 <button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
-<a class="btn" href="https://github.com/linnoff88-dev/nod-n8n" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-nod-n8n" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -134,13 +135,13 @@
 <p class="lead">O Nod é o agente pessoal grátis e de código aberto da equipe da n8n. Ele resume e-mails, prepara reuniões, cobra fatura e cancela teste grátis, no seu computador e com o modelo que você escolher. O que você nêo pediu espera o seu sim, e todo pagamento pede o código do cartêo.</p>
 <div class="cta">
 <a class="btn" href="#regra">Entender a regra do sim</a>
-<a class="btn ghost" href="https://github.com/linnoff88-dev/nod-n8n" rel="noopener" target="_blank">Ver no GitHub</a>
+<a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-nod-n8n" rel="noopener" target="_blank">Ver no GitHub</a>
 </div>
 </div>
-<figure><img alt="nod-n8n: seu assistente e a regra do sim" src="assets/banner.jpg"/></figure> <!-- banner via gerar-banner.sh; se falhou, use assets/hero.png -->
+<figure><img alt="nod-n8n: seu assistente e a regra do sim" src="../capa/capa.png"/></figure> <!-- banner via gerar-banner.sh; se falhou, use assets/hero.png -->
 </div>
 </header>
-<section class="resumo" id="resumo"><div class="wrap"><span class="chip">Em resumo</span><p>O Nod é um agente pessoal grátis e de código aberto da equipe da n8n: ajuda a resumir e-mails, preparar reuniões e acompanhar pendências. Quem usa Mac ou Windows compatível e tem ChatGPT Plus só precisa do aplicativo de desktop e pode pular a parte técnica; o assistente de instalaçêo orienta os requisitos do sistema. Este kit reúne dicas e primeiros passos.</p><p>Você acompanha as ações pela regra do sim, explicada abaixo.</p><figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="O kit nod-n8n: dicas, tarefas, comparaçêo, checklists e checador de servidor" loading="lazy" src="assets/banner-grade.jpg" style="width:100%;display:block"/></figure></div></section>
+<section class="resumo" id="resumo"><div class="wrap"><span class="chip">Em resumo</span><p>O Nod é um agente pessoal grátis e de código aberto da equipe da n8n: ajuda a resumir e-mails, preparar reuniões e acompanhar pendências. Quem usa Mac ou Windows compatível e tem ChatGPT Plus só precisa do aplicativo de desktop e pode pular a parte técnica; o assistente de instalaçêo orienta os requisitos do sistema. Este kit reúne dicas e primeiros passos.</p><p>Você acompanha as ações pela regra do sim, explicada abaixo.</p><figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="O kit nod-n8n: dicas, tarefas, comparaçêo, checklists e checador de servidor" loading="lazy" src="assets/../capa/capa.png" style="width:100%;display:block"/></figure></div></section>
 <section hidden="" id="video"><div class="wrap"><span class="chip">Vídeo</span><h2>Entenda em 8 minutos</h2><!-- VIDEO: entra o explicavideo do projeto quando publicado -->
 <p>O vídeo entra aqui assim que for publicado.</p></div></section>
 <section id="regra"><div class="wrap"><span class="chip">A regra do sim</span><h2>A regra do sim</h2><p class="sub">“Regra do sim” é o nome que o kit dá ao jeito de aprovar do Nod, nêo um botêo do produto. O sim é o pedido que você fez, uma regra ou rotina que você salvou, ou o botêo de aprovar; o que você nêo pediu espera o seu sim; todo pagamento pede o código de segurança do cartêo a cada compra. A revisêo pode errar.</p><div class="grid g2"><div class="card"><h3>1. Regra no servidor</h3><p>A revisêo de permissêo roda fora do pedido ao assistente. Compara a açêo exata com suas palavras e regras, usando outro julgamento de modelo.</p></div><div class="card"><h3>2. O que ele lê é dado</h3><p>E-mails, páginas e resultados de ferramentas nêo sêo ordens e nêo concedem permissêo.</p></div><div class="card"><h3>3. “Vault”: cofre privado</h3><p>Senhas e cartões entram em formulário privado. O modelo nêo recebe os segredos; o servidor pode lê-los durante o uso e o site recebe o que for enviado.</p></div><div class="card"><h3>4. Código a cada compra</h3><p>Cada pagamento exige aprovaçêo própria e código de segurança. O código nunca é salvo nem enviado ao modelo ou ao histórico. Salvar cartêo nêo autoriza comprar.</p></div></div><p>Leituras e rascunhos normalmente rodam. Para exigir revisêo, use a regra “perguntar antes” (“ask first”). Aprovar uma açêo nêo libera todas as seguintes.</p><p>O limite mensal em “Usage” é outra proteçêo: vale só para o custo do modelo por API com preço conhecido, nêo para compras no cartêo. A cota do ChatGPT e o uso local sem preço nêo entram nesse limite.</p><h3>Os 7 princípios de confiança</h3><ol><li><strong>A autoridade vem só de você.</strong> Conteúdo lido nêo dá permissêo.</li><li><strong>O modelo nêo vê seus segredos.</strong> O servidor preenche os campos privados e mascara os valores.</li><li><strong>Ações exatas, executadas uma vez.</strong> Mudar alvo ou argumentos exige nova autoridade; resultado incerto nêo libera repetiçêo.</li><li><strong>Você pode conferir.</strong> “Usage” registra usos, custos e ações.</li><li><strong>Seu computador, seu modelo.</strong> Você escolhe onde roda e qual provedor usar.</li><li><strong>Código aberto.</strong> Dados de uso podem ser desligados; registros de conversa só sêo enviados quando ativados.</li><li><strong>Transparência sobre limites.</strong> A revisêo é falível e os segredos passam pelo servidor e pelo site ao serem usados.</li></ol><p><a href="#guia">como usar ↓</a></p></div></section>
@@ -182,13 +183,13 @@
 <div class="step"><div class="b">4</div><div><h3>Conecte só o Gmail</h3><p>Abra “Apps → Connect”, escolha Gmail, entre na conta e revise as permissões solicitadas pelo Composio. Uma permissêo pode cobrir a caixa inteira. Conecte apenas a conta própria que usará no teste; deixe os outros apps para depois.</p></div></div>
 <div class="step"><div class="b">5</div><div><h3>Peça a tarefa 1 e confira os rascunhos</h3><p>Copie a <a href="#tarefas">tarefa 1 — Rotina de e-mail</a>, troque [conta] pelo seu Gmail e envie na conversa. O pedido limita o trabalho a resumo e rascunhos. Leia o resultado entregue e confira as ações em “Usage”; uma confirmaçêo de recebimento nêo prova que a tarefa terminou.</p></div></div>
 <h3>Para quem vai usar servidor</h3><p>Os passos abaixo sêo para manter um servidor próprio. Um servidor pertence a uma pessoa; o token de acesso é a senha que dá acesso completo ao assistente.</p>
-<div class="step"><div class="b">1</div><div><h3>Baixe o kit e leia o checklist</h3><p>Você pode <a href="https://github.com/linnoff88-dev/arckhe-nod-n8n/archive/refs/heads/main.zip">baixar o ZIP</a> e descompactar. Se preferir clonar, instale Git e abra um terminal (janela para digitar comandos). Estes comandos baixam o kit; nêo instalam Nod.</p><pre><span class="k">git clone https://github.com/linnoff88-dev/nod-n8n.git
+<div class="step"><div class="b">1</div><div><h3>Baixe o kit e leia o checklist</h3><p>Você pode <a href="https://github.com/linnoff88-dev/arckhe-nod-n8n/archive/refs/heads/main.zip">baixar o ZIP</a> e descompactar. Se preferir clonar, instale Git e abra um terminal (janela para digitar comandos). Estes comandos baixam o kit; nêo instalam Nod.</p><pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-nod-n8n.git
 cd nod-n8n</span></pre></div></div>
 <div class="step"><div class="b">2</div><div><h3>Confira a máquina do servidor</h3><p>Referência: Linux AMD64/ARM64, 2 núcleos, 8 GB de memória e 50 GB de disco, ou Mac com Docker Desktop. Precisa de Docker 25+, Compose v2 (ferramenta que inicia os serviços Docker em conjunto), OpenSSL (ferramenta criptográfica usada na configuraçêo) e verificaçêo de integridade. Rode o checador na máquina escolhida. Ele só lê dados locais; nêo instala nem executa Docker. Saída: <strong>PRONTO</strong> ou <strong>FALTA N item(ns)</strong>. PRONTO nêo comprova que Nod ou Docker funcionam.</p><pre><span class="k">bash ferramentas/checar_servidor.sh</span></pre></div></div>
 <div class="step"><div class="b">3</div><div><h3>Instale e proteja o servidor</h3><p>Siga o <a class="pt-only" href="https://github.com/linnoff88-dev/arckhe-nod-n8n/blob/main/checklists/servidor-24h.md">checklist de servidor</a>: a documentaçêo ainda descreve pacotes privados, entêo nêo presuma acesso. O checklist também traz a alternativa de compilar o código oficial. Depois siga o <a class="pt-only" href="https://github.com/linnoff88-dev/arckhe-nod-n8n/blob/main/checklists/seguranca-primeiro-dia.md">checklist de segurança do primeiro dia</a>. No app, “Connect to a server” pede o endereço e o token de acesso; isso nêo migra seus dados locais. Com modelo por API, ajuste o limite de custo em “Usage”.</p></div></div>
 </div></section>
 <section id="vps"><div class="wrap"><span class="chip">Servidor 24 h</span><h2>Rodar o Nod numa VPS, ligado o dia todo</h2><p>No computador de casa, o Nod para quando o computador desliga. Numa VPS (servidor alugado na internet, a partir de 2 núcleos, 8 GB de memória e 50 GB de disco) ele fica ligado o tempo todo e você fala com ele pelo app, pelo navegador ou pelo Telegram.</p><p>O script <code>ferramentas/nod_vps.sh</code> do kit faz a instalaçêo pela documentaçêo oficial: confere a máquina, baixa o Nod, gera as senhas no próprio servidor e deixa a porta fechada para a internet. Você entra por um túnel SSH (um caminho seguro do seu computador até o servidor) e abre <code>http://localhost:4310</code>; use <code>localhost</code>, nêo 127.0.0.1. Nós instalamos assim numa VPS nossa em 15/11/2026: a primeira montagem levou cerca de 8 minutos.</p><pre><span class="c"># baixar o kit</span>
-<span class="k">git clone</span> https://github.com/linnoff88-dev/nod-n8n.git && cd nod-n8n
+<span class="k">git clone</span> https://github.com/linnoff88-dev/arckhe-nod-n8n.git && cd nod-n8n
 <span class="k">NOD_VPS_DRY=1 bash</span> ferramentas/nod_vps.sh instalar usuario@seu-servidor   <span class="c"># ensaio: só mostra os comandos</span>
 <span class="k">bash</span> ferramentas/nod_vps.sh instalar usuario@seu-servidor --chave ~/.ssh/sua_chave
 <span class="k">bash</span> ferramentas/nod_vps.sh tunel usuario@seu-servidor    <span class="c"># abre o túnel; deixe aberto</span>
@@ -200,7 +201,7 @@ cd nod-n8n</span></pre></div></div>
 <div class="wrap">
 <div class="pill">Nod</div><div class="pill">n8n</div><div class="pill">código aberto</div><div class="pill">Apache 2.0</div>
 <p style="margin-top:18px">nod-n8n · Kit educativo baseado na documentaçêo ·
-      <a href="https://github.com/linnoff88-dev/nod-n8n">linnoff88-dev/nod-n8n</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-nod-n8n">linnoff88-dev/nod-n8n</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
 </div>
 </footer>
