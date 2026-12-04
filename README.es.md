@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![nod-n8n](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-nod-n8n/guia/es/)
+[![nod-n8n](https://linnoff88-dev.github.io/arckhe-nod-n8n/guia/)](https://linnoff88-dev.github.io/arckhe-nod-n8n/guia/es/)
 
 ## Qué es
 
